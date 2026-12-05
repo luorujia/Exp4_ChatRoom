@@ -1,0 +1,29 @@
+# 编译产物
+release/
+debug/
+Makefile*
+.qmake.stash
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# 运行产物
+run/*.dll
+run/*.exe
+run/platforms/
+run/imageformats/
+run/iconengines/
+run/styles/
+run/tls/
+run/networkinformation/
+run/generic/
+run/server.log
+
+# 临时调试截图
+screenshots/_*.png
+screenshots/0*.png
+screenshots/c*.png
+screenshots/s*.png
